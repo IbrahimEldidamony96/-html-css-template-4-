@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template-4</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <aside>
+        <h3>Elzero</h3>
+        <ul>
+            <li><a href="index.html"><i class="fa-regular fa-chart-bar fa-fw"></i><P>Dashboard</P></a></li>
+            <li><a href="settings.html"><i class="fa-solid fa-gear fa-fw"></i><p>Setting</p></a></li>
+            <li><a href="profile.html"><i class="fa-regular fa-user fa-fw"></i><p>Profile</p></a></li>
+            <li><a href="projects.html"><i class="fa-solid fa-diagram-project fa-fw"></i><p>projects</p></a></li>
+            <li><a href="courses.html"><i class="fa-solid fa-graduation-cap fa-fw"></i><p>Courses</p></a></li>
+            <li><a href="friends.html"><i class="fa-regular fa-circle-user fa-fw"></i><p>Friends</p></a></li>
+            <li><a href="files.html"><i class="fa-regular fa-file fa-fw"></i><p>Files</p></a></li>
+            <li><a href="plans.html"><i class="fa-regular fa-credit-card fa-fw"></i><p>Plans</p></a></li>
+        </ul>
+    </aside>
+    <main>
+        <header>
+            <input type="search" name="search" id="search" placeholder="Type A Keyword">
+            <div class="icons">
+                <i class="fa-regular fa-bell fa-lg"></i>
+                <img src="images/avatar.png" alt="">
+            </div>
+        </header>
+        <section class="active setting" id="setting">
+            <h3>Setting</h3>
+            <div class="content">
+                <div class="box">
+                    <h4>Site Control</h4>
+                    <p>Control The Website If There Is Maintenance</p>
+                    <div class="control">
+                        <div class="text">
+                            <h5>Website Control</h5>
+                        <p>Open/Close Website And Type The Reason</p>
+                        </div>
+                        
+                        <!-- toogle  -->
+                        <label>
+                            <input class="toggle-checkbox" type="checkbox"  >
+                            <div class="toggle-switch"></div>
+                        </label>
+                    </div>
+                    <textarea placeholder="close message contact"></textarea>
+                </div>
+                <div class="box">
+                    <h4>General Info</h4>
+                    <p>General Information About Your Account</p>
+                    <form action="" class="info">
+                        <label for="">
+                            First name
+                            <input type="text" placeholder="First Name">
+                        </label>
+                        <label for="">
+                            Last name
+                            <input type="text" placeholder="Last Name">
+                        </label>
+                        <div class="email">
+                            <div class="input">
+                                <label for="">Email</label>
+                                <input type="email" value="kemodydy20@gmail.com" readonly>
+                                
+                            </div>
+                            <input type="submit" value="Change">
+                        </div>
+                    </form>
+                </div>
+                <div class="box">
+                    <h4>Security Info</h4>
+                    <p>Security Information About Your Account</p>
+                    <!-- control class added to inherit the classes of first control section  -->
+                    <div class="control security">
+                        <div class="text">
+                            <h5>Password</h5>
+                            <p>Last Change On 25/10/2021</p>
+                        </div>
+                        <div class="link one">
+                            <a href="#">Change</a>
+                        </div>
+                    </div>
+                    <div class="control security">
+                        <div class="text">
+                            <h5>Two-Factor Authentication</h5>
+                            <p>Enable/Disable The Feature</p>
+                        </div>
+                        <label>
+                            <input class="toggle-checkbox" type="checkbox"  >
+                            <div class="toggle-switch"></div>
+                        </label>                    
+                    </div>
+                    <div class="control security">
+                        <div class="text">
+                            <h5>Devices</h5>
+                            <p>Check The Login Devices List</p>
+                        </div>
+                        <div class="link two">
+                            <a href="#">Devices</a>
+                        </div>                   
+                    </div>
+                </div>
+                <div class="box">
+                    <h4>Social Info</h4>
+                    <p>Social Media Information</p>
+                    <div class="social">
+                        <i class="fa-brands fa-twitter "></i>
+                        <input type="text" placeholder="Twitter Username">
+                    </div>
+                    <div class="social">
+                        <i class="fa-brands fa-facebook-f "></i>
+                        <input type="text" placeholder="Twitter Username">
+                    </div>
+                    <div class="social">
+                        <i class="fa-brands fa-linkedin "></i>
+                        <input type="text" placeholder="Twitter Username">
+                    </div>
+                    <div class="social">
+                        <i class="fa-brands fa-youtube "></i>
+                        <input type="text" placeholder="Twitter Username">
+                    </div>
+                </div>
+                <!-- widgets is not commnplete -->
+                <div class="box">
+                    <h4>Widgets Control</h4>
+                    <p>Show/Hide Widgets</p>
+                    <div class="widgets " >
+                        
+                        <div class="widget">
+                            <input type="checkbox" id="one" checked>
+                            <label for="one">Quick Draft</label>
+                        </div>
+                        <div class="widget">
+                            <input type="checkbox" checked id="two">
+                            <label for="two">Yearly Targets</label>
+                        </div>
+                        <div class="widget">
+                            <input type="checkbox" id="three" checked>
+                            <label for="three">Tickets Statistics</label>
+                        </div>
+                        <div class="widget">
+                            <input type="checkbox" id="four" checked>
+                            <label for="four">Latest News</label>
+                        </div>
+                        <div class="widget">
+                            <input type="checkbox" id="five" >
+                            <label for="five">Latest Tasks</label>
+                        </div>
+                        <div class="widget">
+                            <input type="checkbox" id="six" checked>
+                            <label for="six">Top Search Items</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="box">
+                    <h4>Backup Manager</h4>
+                    <p>Control Backup Time And Location </p>
+                    <div class="radio-box">
+                        <div class="radio">
+                            <input type="radio">
+                            <label for="">Daily</label>
+                        </div>
+                        <div class="radio">
+                            <input type="radio">
+                            <label for="">Weekly</label>
+                        </div>
+                        <div class="radio">
+                            <input type="radio">
+                            <label for="">Mounthly</label>
+                        </div>
+                    </div>
+                    <div class="servers">
+                        <input class="serv" type="radio" name="mega" id="mega" >
+
+                        <div class="server">
+
+                            <label for="mega">
+                                <i class="fa-solid fa-server "></i>
+                                <p>Megaman</p>
+                            </label>
+                        </div>
+                        <input class="serv" type="radio" name="zero" id="zero" checked>
+
+                        <div class="server">
+                            <label for="zero">
+                                <i class="fa-solid fa-server "></i>
+                                <p>Zero</p>
+                            </label>
+                        </div>
+                        <input class="serv" type="radio" name="sigma" id="sigma">
+
+                        <div class="server">
+
+                            <label for="sigma">
+                                <i class="fa-solid fa-server "></i>
+                                <p>Sigma</p>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
